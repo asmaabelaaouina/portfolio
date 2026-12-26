@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asmaa Belaaouina | Développeuse web Full Stack</title>
+<meta name="claude:search" content="Portfolio personnel d’Asmaa Belaaouina, étudiante en développement web Full Stack à Marrakech. Design rose et lilas animé : compétences, projets, formation et contact.">
+<meta name="description" content="Portfolio d’Asmaa Belaaouina, étudiante Full Stack à l’OFPPT Marrakech.">
+<meta property="og:title" content="Asmaa Belaaouina | Développeuse web Full Stack">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff5fa;--card:#ffffff;--line:#f6cfe2;--text:#3d1638;--soft:#7d5677;--violet:#a855f7;--blue:#d6247a;--grad:linear-gradient(100deg,#db2777,#9333ea)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d0c22;--card:#2b1432;--line:#55295a;--text:#ffeaf6;--soft:#d3aeca;--blue:#ff82bd}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1d0c22;--card:#2b1432;--line:#55295a;--text:#ffeaf6;--soft:#d3aeca;--blue:#ff82bd}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font:400 1.02rem/1.65 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;line-height:1.1}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1100px,100% - 40px);margin:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:16px}
+.logo{font-size:1.45rem;font-weight:800}
+.links{display:flex;gap:24px;color:var(--soft)}.links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:11px 20px;font:600 .95rem Figtree,system-ui,sans-serif;color:var(--text);background:transparent;cursor:pointer;transition:.25s}
+.btn:hover:not(:disabled){transform:translateY(-2px);border-color:var(--violet)}
+.btn.main{background:var(--grad);border-color:transparent;color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.menu{display:none}
+section{padding:90px 0}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:32px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;min-height:82svh;padding:56px 0}
+h1{font-size:clamp(2.6rem,6.4vw,4.8rem);font-weight:800;letter-spacing:-.025em}
+.role{font-size:1.2rem;font-weight:600;color:var(--blue);margin:20px 0 10px}
+.soft{color:var(--soft);max-width:62ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.editor{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px -30px #db277788;overflow:hidden}
+.tabs{display:flex;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--soft);padding:13px 18px;font:500 .9rem Figtree,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{color:var(--text);border-color:var(--violet)}
+pre{padding:22px;min-height:230px;overflow-x:auto;font:.9rem/1.9 ui-monospace,Menlo,monospace;color:var(--text)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--violet)}
+.card h3{font-size:1.3rem;margin-bottom:12px}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.stats div{border-left:3px solid var(--violet);padding:4px 18px;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.tags li{border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:.93rem}
+.shot{height:160px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#ffc4dd,#dcc6ff);color:var(--soft);margin-bottom:18px}
+.time{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:32px}
+.time b{color:var(--blue)}
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:40px}
+.info{display:grid;gap:14px;align-content:start}.info>*{display:flex;gap:12px;align-items:center;overflow-wrap:anywhere}
+label{display:block;font-weight:600;margin-bottom:14px}
+input,textarea{display:block;width:100%;margin-top:6px;padding:12px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;font:inherit}
+.err{color:#e11d48;font-weight:400;font-size:.9rem}
+.note{margin-top:14px;color:var(--blue)}
+footer{border-top:1px solid var(--line);padding:30px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+@media(max-width:820px){.hero,.contact{grid-template-columns:1fr}.menu{display:inline-flex;padding:10px}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px;border-bottom:1px solid var(--line)}.links.open{display:flex}nav .cta{margin-left:auto}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background-image:radial-gradient(circle at 10% 15%,#f472b633,transparent 35%),radial-gradient(circle at 90% 45%,#a855f72b,transparent 35%);overflow-x:hidden}
+.card{border-radius:26px;box-shadow:0 18px 40px -28px #db2777}.card:hover{transform:translateY(-8px) rotate(-.6deg)}
+.tags li{transition:.25s}.tags li:hover{background:var(--grad);color:#fff;transform:scale(1.08)}
+h1{animation:up .9s both}.role,.hero .soft{animation:up .9s .2s both}
+.art{display:grid;gap:18px}.art svg{width:100%;max-width:380px;margin:auto;animation:float 5s ease-in-out infinite}
+.art img{width:260px;height:260px;border-radius:50%;object-fit:cover;margin:auto}
+.shot{font-size:3.4rem}.shot span{animation:float 4s ease-in-out infinite}
+.petal{position:fixed;top:-40px;pointer-events:none;z-index:1;opacity:.7;animation:fall linear infinite}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes fall{to{transform:translate(70px,110vh) rotate(360deg)}}
+@supports(animation-timeline:view()){section{animation:up both;animation-timeline:view();animation-range:entry 0% entry 25%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.petal{display:none}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<noscript>Ce portfolio nécessite JavaScript.</noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script>window.react=window.React;</script>
+<script src="https://cdn.jsdelivr.net/npm/lucide-react@0.383.0/dist/umd/lucide-react.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+const html = htm.bind(React.createElement), { useState } = React, I = window.LucideReact;
+
+// EDIT HERE: fill in your real details. Empty values show as placeholders.
+const CONTACT = { email: "", phone: "", linkedin: "", github: "" };
+const PROJECTS = [1, 2, 3].map(n => ({ name: "Projet " + n + " (exemple)", text: "Décrivez le besoin, la réalisation et votre rôle.", tech: ["Technologies à ajouter"], image: "", github: "", demo: "" }));
+
+const NAV = [["home","Accueil"],["about","À propos"],["skills","Compétences"],["projects","Projets"],["education","Formation"],["contact","Contact"]];
+const SKILLS = {
+  "Développement front-end": ["HTML5", "CSS3", "JavaScript", "React", "Bootstrap"],
+  "Développement back-end": ["PHP", "Laravel", "Python", "Programmation orientée objet (POO)"],
+  "Bases de données": ["SQL", "NoSQL", "MySQL"],
+  "Outils et méthodes": ["Git", "GitHub", "Visual Studio Code", "Jira", "UML", "Merise", "Méthode Agile"],
+  "Connaissances complémentaires": ["Cloud computing", "IaaS, PaaS, SaaS", "Introduction aux applications cloud natives"],
+  "Qualités personnelles": ["Travail en équipe", "Organisation", "Adaptabilité", "Motivation", "Sérieux", "Apprentissage continu"]
+};
+const CODE = {
+  "asmaa.js": `const asmaa = {\n  role: "Développeuse Full Stack",\n  school: "OFPPT, Marrakech",\n  year: 2\n};`,
+  "stack.php": `<?php\n$frontend = ['React', 'Bootstrap'];\n$backend  = ['Laravel', 'Python'];\n$data     = ['MySQL', 'NoSQL'];`,
+  "langues.json": `{\n  "Arabe": "langue maternelle",\n  "Français": "bon niveau",\n  "Anglais": "intermédiaire"\n}`
+};
+
+const Btn = ({ url, icon, children }) => url
+  ? html`<a className="btn" href=${url} target="_blank" rel="noopener noreferrer"><${icon} size=${16}/>${children}</a>`
+  : html`<button className="btn" disabled title="Lien pas encore ajouté"><${icon} size=${16}/>${children}</button>`;
+
+const Section = ({ id, title, children }) => html`<section id=${id} className="wrap"><h2>${title}</h2>${children}</section>`;
+const Tags = ({ items }) => html`<ul className="tags">${items.map(t => html`<li key=${t}>${t}</li>`)}</ul>`;
+
+const PHOTO = ""; // photo: data URI
+const Art = () => PHOTO ? html`<img src=${PHOTO} alt="Asmaa Belaaouina"/>` : html`<svg viewBox="0 0 400 360" role="img" aria-label="Illustration d'une développeuse devant son ordinateur">
+<circle cx="200" cy="180" r="160" fill="#f9a8d4" opacity=".35"/>
+<path d="M122 215C95 90 145 50 200 50s105 40 78 165z" fill="#4a1d45"/>
+<path d="M115 310c5-80 40-105 85-105s80 25 85 105z" fill="#c084fc"/>
+<circle cx="200" cy="145" r="58" fill="#f6c7a8"/>
+<path d="M142 140c0-80 105-95 117-5-45 0-75-15-88-35-5 20-15 33-29 40z" fill="#4a1d45"/>
+<g fill="none" stroke="#4a1d45" stroke-width="4" stroke-linecap="round"><path d="M170 148q9-8 18 0M213 148q9-8 18 0M185 173q15 14 30 0"/></g>
+<g fill="#f472b6" opacity=".6"><circle cx="165" cy="168" r="9"/><circle cx="236" cy="168" r="9"/></g>
+<rect x="115" y="232" width="170" height="100" rx="12" fill="#db2777"/><text x="200" y="291" text-anchor="middle" font-size="30" fill="#fff">&lt;/&gt;</text>
+<rect x="90" y="330" width="220" height="14" rx="7" fill="#9d174d"/>
+<g font-size="30"><text x="45" y="105">🌸</text><text x="325" y="90">✨</text><text x="330" y="250">💜</text><text x="35" y="260">🎀</text></g></svg>`;
+const Petals = () => [5,18,33,52,68,81,93].map((x,i) => html`<span key=${x} className="petal" aria-hidden="true" style=${{left:x+"%",animationDuration:9+i%4*3+"s",animationDelay:-i*2+"s"}}>${i%2?"🌸":"✨"}</span>`);
+
+function Header() {
+  const [open, setOpen] = useState(false);
+  return html`<header><nav className="wrap" aria-label="Principal">
+    <a className="logo" href="#home">ASMAA.</a>
+    <div className=${"links" + (open ? " open" : "")}>${NAV.map(([id,n]) => html`<a key=${n} href=${"#" + id} onClick=${() => setOpen(false)}>${n}</a>`)}</div>
+    <a className="btn main cta" href="#contact">Me contacter</a>
+    <button className="btn menu" aria-label="Ouvrir ou fermer le menu" aria-expanded=${open} onClick=${() => setOpen(!open)}><${open ? I.X : I.Menu} size=${20}/></button>
+  </nav></header>`;
+}
+
+function Hero() {
+  const [tab, setTab] = useState("asmaa.js");
+  return html`<div id="home" className="wrap hero">
+    <div><h1>Salut, moi c’est Asmaa Belaaouina 🌸</h1>
+      <p className="role">Développeuse web Full Stack | Étudiante en développement digital</p>
+      <p className="soft">Passionnée de développement web, j’aime créer des applications modernes, responsives et faciles à utiliser. J’apprends sans cesse pour transformer des idées en expériences numériques qui fonctionnent.</p>
+      <div className="actions"><a className="btn main" href="#projects">Voir mes projets</a><a className="btn" href="#contact">Me contacter</a></div>
+    </div>
+    <div className="art"><${Art}/><div className="editor">
+      <div className="tabs">${Object.keys(CODE).map(k => html`<button key=${k} aria-pressed=${tab === k} onClick=${() => setTab(k)}>${k}</button>`)}</div>
+      <pre><code>${CODE[tab]}</code></pre>
+    </div></div>
+  </div>`;
+}
+
+function Contact() {
+  const empty = { name: "", email: "", subject: "", message: "" };
+  const [v, setV] = useState(empty), [err, setErr] = useState({}), [done, setDone] = useState(false);
+  const check = () => {
+    const e = {};
+    Object.keys(empty).forEach(k => { if (!v[k].trim()) e[k] = "Veuillez remplir ce champ."; });
+    if (v.email && !/^\S+@\S+\.\S+$/.test(v.email)) e.email = "Saisissez une adresse comme nom@exemple.com.";
+    setErr(e); setDone(!Object.keys(e).length);
+  };
+  const field = (k, label) => html`<label>${label}
+    <${k === "message" ? "textarea" : "input"} rows=${k === "message" ? 5 : undefined} type=${k === "email" ? "email" : undefined} value=${v[k]} aria-invalid=${!!err[k]} onChange=${e => { setV({ ...v, [k]: e.target.value }); setDone(false); }}/>
+    ${err[k] && html`<span className="err" role="alert">${err[k]}</span>`}</label>`;
+  const rows = [[I.Mail, CONTACT.email, "E-mail", "mailto:"], [I.Phone, CONTACT.phone, "Téléphone", "tel:"], [I.Linkedin, CONTACT.linkedin, "LinkedIn", ""], [I.Github, CONTACT.github, "GitHub", ""]];
+  return html`<${Section} id="contact" title="Contactez-moi 💌"><div className="contact">
+    <div className="info">
+      <p className="soft">Une question ou un projet ? Écrivez-moi.</p>
+      ${rows.map(([Icon, val, label, pre]) => html`<div key=${label}><${Icon} size=${20}/>${val ? html`<a href=${pre + val} target="_blank" rel="noopener noreferrer">${val}</a>` : html`<span className="soft">${label} : à ajouter</span>`}</div>`)}
+      <div><${I.MapPin} size=${20}/>Marrakech, Maroc</div>
+    </div>
+    <div className="card">${field("name", "Nom")}${field("email", "E-mail")}${field("subject", "Objet")}${field("message", "Message")}
+      <button className="btn main" onClick=${check}><${I.Send} size=${16}/>Vérifier le message</button>
+      <p className="note" role="status">${done ? "Champs valides, mais rien n’a été envoyé : " : ""}ce formulaire doit être relié à un service d’e-mail pour envoyer des messages.</p>
+    </div>
+  </div></${Section}>`;
+}
+
+function App() {
+  return html`<div><${Petals}/><${Header}/><main><${Hero}/>
+    <${Section} id="about" title="À propos de moi">
+      <p className="soft">Étudiante en deuxième année de développement digital, option web Full Stack, à l’OFPPT de Marrakech. J’aime les deux côtés d’une application : l’interface, et le serveur avec sa base de données. J’apprécie la résolution de problèmes et la découverte de nouvelles technologies.</p>
+      <div className="stats"><div>Étudiante en 2e année</div><div>Développement web Full Stack</div><div>Marrakech, Maroc</div></div>
+    </${Section}>
+    <${Section} id="skills" title="Mes compétences"><div className="cols">${Object.entries(SKILLS).map(([k, items]) => html`<div className="card" key=${k}><h3>${k}</h3><${Tags} items=${items}/></div>`)}</div></${Section}>
+    <${Section} id="projects" title="Mes projets"><div className="cols">${PROJECTS.map(p => html`<article className="card" key=${p.name}>
+      <div className="shot">${p.image ? html`<img src=${p.image} alt=${p.name} style=${{ width: "100%", height: "100%", objectFit: "cover" }}/>` : html`<span>${["🛍️","📅","💬"][PROJECTS.indexOf(p)] || "💻"}</span>`}</div>
+      <h3>${p.name}</h3><p className="soft">${p.text}</p><br/><${Tags} items=${p.tech}/>
+      <div className="actions"><${Btn} url=${p.github} icon=${I.Github}>GitHub</${Btn}><${Btn} url=${p.demo} icon=${I.ExternalLink}>Démo</${Btn}></div>
+    </article>`)}</div></${Section}>
+    <${Section} id="education" title="Ma formation"><div className="time">
+      <div><b>2025 – aujourd’hui</b><h3>Technicien Spécialisé en Développement Digital, option Web Full Stack</h3><p className="soft">OFPPT, NTIC, Marrakech</p></div>
+      <div><b>2025</b><h3>Baccalauréat Sciences Physiques</h3><p className="soft">Option Français</p></div>
+    </div></${Section}>
+    <${Contact}/></main>
+    <footer><div className="wrap"><span>Conçu et développé par Asmaa Belaaouina</span>
+      <div className="actions" style=${{ margin: 0 }}><${Btn} url=${CONTACT.github} icon=${I.Github}>GitHub</${Btn}><${Btn} url=${CONTACT.linkedin} icon=${I.Linkedin}>LinkedIn</${Btn}><a className="btn" href="#home"><${I.ArrowUp} size=${16}/>Retour en haut</a></div>
+    </div></footer></div>`;
+}
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script>
+</body>
+</html>
